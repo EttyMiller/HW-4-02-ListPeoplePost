@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>HW_4_02_ListPeoplePost.Web</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HW 4-02 ListPeoplePost.Data\HW 4-02 ListPeoplePost.Data.csproj" />
+  </ItemGroup>
+
+</Project>
